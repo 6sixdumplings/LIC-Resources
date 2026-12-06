@@ -1,111 +1,170 @@
----
-title: "The Sermon on the Mount — Home Index"
-description: "A central jump site and narrative guide for the Matthew 5-7 sermon series in 2026."
----
+{# Growing in Christ (GIC)
 
-## 🗂️ Sermon Directory 
+## A Discipleship Pathway for Following Jesus
 
-Navigate directly to individual sermon manuscripts, bilingual study editions, and translation notes.
-
-### 1. Kingdom Character (The Beatitudes)
-* **Matt 5:7–8: Blessed are the Merciful and Pure in Heart**
-  * Date Preached: 22 March 2026
-  * [[Matt05v07-08_EN-CN_LIC2026-03-22_Beatitudes-Part02|📖 English-Chinese Bilingual Manuscript (Matt 5:7–8)]]
-* **Matt 5:9–12: Blessed are the Peacemakers and the Persecuted**
-  * Date Preached: 31 March 2026
-  * [[Matt05v09-12_EN-CN_LIC2026-03-31_Peacemakers-Persecuted|📖 English-Chinese Bilingual Manuscript (Matt 5:9–12)]]
-
-### 2. Kingdom Witness (Salt and Light)
-* **Matt 5:13: You Are the Salt of the Earth**
-  * Date Preached: 31 May 2026
-  * [[Matt05v13_EN_LIC2026-05-31_Light-of-Earth|📖 English Manuscript: You are the Salt of the Earth (Matt 5:13)]]
-* **Matt 5:14–16: You Are the Light of the World**
-  * Date Preached: 31 May 2026
-  * [[Matt05v14-16_EN_LIC2026-05-31_Light-of-World |📖 English Manuscript: You are the Light of the World (Matt 5:14–16)]]
-
-### 3. Kingdom Ethics (Radical Heart Righteousness)
-* **Matt 5:21–26: Anger & Urgent Reconciliation**
-  * Date Preached: 19 July 2026
-  * [[Matt05v21-26_EN_LIC2026-07-19_Anger-and-Reconciliation|📖 English Manuscript (Matt 5:21–26)]]
-  * [[Matt05v21-26_EN-CN_LIC2026-06-19_Anger-and-Reconciliation|📖 English-Chinese Bilingual Manuscript (Matt 5:21–26)]]
-* **Matt 5:27–30: Battle for the Heart (Lust & Purity)**
-  * Date Preached: 26 October 2026
-  * [[Matt05v27-32_EN-v3_BattleHeart_LIC2026-10-26|📖 English Manuscript (Matt 5:27–32)]]
-  * [[Matt05v27-29_EN-CN-v3_TheBattleHeart_LIC2026-10|📖 English-Chinese Bilingual Manuscript (Matt 5:27–29)]]
-  * [[Matt5v27-29_AFR-v3_BattleForTheHeart|🇿🇦 Afrikaans Translation: Die Stryd vir die Hart (Matt 5:27–29)]]
-* **Matt 5:31–32: Marriage, Divorce, and Remarriage**
-  * Date Preached: 22 November 2026
-  * [[Matt05v31-32-EN-v1_MarriageDivorceRemarriage_LIC2026-11-22|📖 English Manuscript (Matt 5:31–32)]]
-  * [[Matt05v31-32_EN-CN-v1_LIC2026-11-22_Marriage-Divorce-Remarriage|📖 English-Chinese Bilingual Manuscript (Matt 5:31–32)]]
-
----
-# The Sermon on the Mount Collection: Kingdom Character, Witness, and Heart Ethics
-
-> *"You are the salt of the earth... You are the light of the world. A city set on a hill cannot be hidden."* — **Matthew 5:13–14**
-
-Welcome to **The Sermon on the Mount Collection**. This repository serves as a central jump site and narrative roadmap for the Matthew 5 sermon series preached at **Lakeside International Church (LIC)** in 2026.
+Welcome to the **Growing in Christ (GIC) Learning Hub**, a curated collection of Bible studies, discipleship resources, leadership training materials, and teaching content designed to help believers **Follow Christ, Belong in Christ, Grow in Christ, Lead for Christ, and Multiply for Christ**. The structure below is based on the five phases of the GIC pathway.
 
 ---
 
-## 📖 The Narrative Arc of Matthew 5
+## 🚧 Under Construction
 
-The Sermon on the Mount represents Jesus’ definitive manifesto on citizenship in the Kingdom of Heaven. Rather than offering isolated moral maxims, Jesus lays out a tightly integrated, progressive framework for heart transformation.
+The **Sermon on the Mount (Matthew 5-7)** resource library is currently available and largely complete.
 
-```
-┌─────────────────────────────────────────────────────────────────────────┐
-│                          THE NARRATIVE FLOW                             │
-├─────────────────────────────────────────────────────────────────────────┤
-│ 1. KINGDOM CHARACTER (Matt 5:3–12)                                      │
-│    Internal transformation through the Beatitudes                       │
-│    └─► Poor in Spirit ──► Mourning ──► Meekness ──► Hungering           │
-│                                                                         │
-│ 2. KINGDOM WITNESS (Matt 5:13–16)                                       │
-│    Public impact of transformed citizens                                │
-│    ├─► Salt of the Earth (Moral Preservation & Spiritual Flavor)        │
-│    └─► Light of the World (Visible Good Deeds for God's Glory)          │
-│                                                                         │
-│ 3. KINGDOM ETHICS (Matt 5:21–32)                                        │
-│    Radical heart-level righteousness replacing legalistic loopholes     │
-│    ├─► Anger & Bitterness ──► Urgent Reconciliation (5:21–26)           │
-│    ├─► Lust & Covetousness ──► Radical Mortification of Sin (5:27–30)   │
-│    └─► Marital Breakdown   ──► Covenant Faithfulness (5:31–32)          │
-└─────────────────────────────────────────────────────────────────────────┘
-```
+The **Adult Bible Study (ABS)** question sets for The Sermon on the Mount (Matt 5-7) , **James**, **1 John**, and **Titus** have also been completed and are being progressively edited, formatted, and uploaded. 
 
-### 1. Kingdom Character: The Beatitudes (Matt 5:3–12)
-Jesus begins not with commands, but with blessings (*macarisms*). The Beatitudes describe the inner heart dispositions of kingdom citizens:
-* **The Needy & Merciful Heart**: Those who are *poor in spirit* (v.3) recognize spiritual bankruptcy, producing *mercy* toward others (v.7).
-* **The Repentant & Pure Heart**: Those who *mourn over sin* (v.4) are purified within, becoming *pure in heart* (v.8).
-* **The Humble & Peacemaking Heart**: The *meek* (v.5) yield self-will to become active *peacemakers* (v.9).
-* **The Righteous & Enduring Heart**: Those who *hunger for righteousness* (v.6) endure *persecution* for Christ's sake (v.10–12).
+Over the next 18 months, new Ephesians resources, youth studies, discipleship materials, devotionals, and leadership resources will be added as they are completed.
 
-### 2. Kingdom Witness: Salt and Light (Matt 5:13–16)
-Transformed character flows into public testimony:
-* **Salt of the Earth (v.13)**: Restraining moral decay in society while enriching the world with gospel truth. Losing "saltiness" means compromising until witness becomes worthless.
-* **Light of the World (v.14–16)**: Functioning as a city set on a hill. Authentic faith shines through good deeds (*kalos*) that direct praise to the Heavenly Father.
-
-### 3. Kingdom Ethics: Heart Transformation (Matt 5:21–32)
-Exposing legalistic loopholes, Jesus introduces the radical formula: *"You have heard that it was said... but I tell you."*
-* **Anger & Reconciliation (v.21–26)**: Murder originates in unresolved resentment and contemptuous insults (*Raca*). Urgent reconciliation must precede worship.
-* **Lust & Purity (v.27–30)**: Adultery begins in intentional lust. Jesus commands radical, decisive mortification of sin to sever temptation at its root.
-* **Marriage & Covenant Faithfulness (v.31–32)**: Rebutting casual divorce allowances, Jesus upholds God's creation design of lifelong marital fidelity.
+Thank you for your patience as this learning hub continues to grow.
 
 ---
 
 
 
-## 📋 Comprehensive Source Master Inventory
+# Start the GIC Journey
 
-| Passage | Preach Date | Title / Topic | Format / Language | Valid Target Link |
-| :--- | :--- | :--- | :--- | :--- |
-| **Matt 5:7–8** | 22 Mar 2026 | Beatitudes: Mercy & Purity | English / Chinese | [[Matt05v07-08_EN-CN_LIC2026-03-22_Beatitudes-Part02]] |
-| **Matt 5:9–12** | 31 Mar 2026 | Peacemakers & Persecuted | English / Chinese | [[Matt05v09-12_EN-CN_LIC2026-03-31_Peacemakers-Persecuted]] |
-| **Matt 5:13** | 31 May 2026 | You are the Salt of the Earth | English | [[Matt05v13_EN_LIC2026-05-31_Light-of-Earth]] |
-| **Matt 5:14–16** | 31 May 2026 | You are the Light of the World | English | [[Matt05v14-16_EN_LIC2026-05-31_Light-of-World]] |
-| **Matt 5:21–26** | 19 Jul 2026 | Anger & Reconciliation | English | [[Matt05v21-26_EN_LIC2026-07-19_Anger-and-Reconciliation]] |
-| **Matt 5:21–26** | 19 Jul 2026 | Anger & Reconciliation | English / Chinese | [[Matt05v21-26_EN-CN_LIC2026-06-19_Anger-and-Reconciliation]] |
-| **Matt 5:27–32** | 26 Oct 2026 | The Battle for the Heart | English | [[Matt05v27-32_EN-v3_BattleHeart_LIC2026-10-26]] |
-| **Matt 5:27–29** | 26 Oct 2026 | The Battle for the Heart | English / Chinese | [[Matt05v27-29_EN-CN-v3_TheBattleHeart_LIC2026-10]] |
-| **Matt 5:27–29** | 26 Oct 2026 | Die Stryd vir die Hart | Afrikaans | [[Matt5v27-29_AFR-v3_BattleForTheHeart]] |
-| **Matt 5:31–32** | 22 Nov 2026 | Marriage, Divorce & Remarriage | English | [[Matt05v31-32-EN-v1_MarriageDivorceRemarriage_LIC2026-11-22]] |
-| **Matt 5:31–32** | 22 Nov 2026 | Marriage, Divorce & Remarriage | English / Chinese | [[Matt05v31-32_EN-CN-v1_LIC2026-11-22_Marriage-Divorce-Remarriage]] |
+## Phase 1: Follow Christ
+
+### Formation of Vision
+
+Explore Jesus' teaching in the Sermon on the Mount.
+
+- Kingdom Identity
+- Kingdom Influence
+- Kingdom Righteousness
+- Kingdom Relationships
+- Kingdom Practices
+- Kingdom Discernment
+- Kingdom Decision
+
+➡ [[GIC_Phase1_Study_Registry|**Enter Phase 1: Follow Christ**]]
+
+---
+
+## Phase 2: Belong in Christ
+
+### Formation of Identity
+
+Discover who we are in Christ through Ephesians.
+
+- Blessed in Christ
+- Knowing God
+- Made Alive by Grace
+- Belonging to God's Family
+- Living in God's Purpose
+- Rooted in Christ's Love
+
+➡ [[GIC_Phase2_Study_Registry|**Enter Phase 2: Belong in Christ**]]
+
+---
+
+## Phase 3: Grow in Christ
+
+### Formation of Character
+
+Develop Christian maturity through James and 1 John.
+
+- Enduring Faith
+- Living Wisdom
+- Authentic Faith
+- Kingdom Relationships
+- Love and Obedience
+- Discernment and Assurance
+
+➡ [[Phase_3_Grow_in_Christ_Formation_of_Character|**Enter Phase 3: Grow in Christ**]]
+
+---
+
+## Phase 4: Lead for Christ
+
+### Formation of Influence
+
+Learn to influence others through Christlike leadership.
+
+- Walking Worthy
+- Equipping Others
+- Leading the New Life
+- Leading Through Relationships
+- Standing Firm
+- Leadership Character
+
+➡ [[Phase_4_Lead_for_Christ_Formation_of_Influence|**Enter Phase 4: Lead for Christ**]]
+
+---
+
+## Phase 5: Multiply for Christ
+
+### Formation of Others
+
+Invest in disciples, leaders, and healthy communities.
+
+- Multiplying Disciples
+- Developing Leaders
+- Building Healthy Teams
+- Strengthening Communities
+- Living on Mission
+
+➡ [[Phase_5_Multiply_for_Christ_Formation_of_Others|**Enter Phase 5: Multiply for Christ**]]
+
+---
+# Bible Study Library
+
+## Available Now
+
+### Matthew | Sermon on the Mount
+
+➡  [[SOM_Sermon-on-the-Moun_index_EN-CN|**24 Studies through Matthew 5-7**]]
+
+- Kingdom Character
+- Kingdom Influence
+- Kingdom Righteousness
+- Kingdom Relationships
+- Kingdom Practices
+- Kingdom Discernment
+- Kingdom Decision
+
+---
+
+## Coming Soon
+
+### Ephesians
+
+**Identity • Community • Walk • Stand**
+
+➡  [[ABS_Ephesians_Index_EN-CN| 37 Studies through Ephesians]]
+
+
+### James
+
+**Faith and Wisdom in Everyday Life**
+
+➡ **Open James Library** 
+### 1 John
+
+**Assurance, Love, and Fellowship**
+
+➡ **Open 1 John Library**
+### Titus
+
+**Leadership, Character, and Good Works**
+
+➡ **Open Titus Library** 
+
+---
+
+
+# Resource Types
+
+Each study may include one or more of the following resources:
+
+|Resource|Description|
+|---|---|
+|AECR|Academic Exegesis, Commentary & Reflection|
+|ABS|Adult Bible Study|
+|YBS|Youth Bible Study|
+|PDS|Personal Discipleship Study|
+|DEV|Devotional Resources|
+
+---
+
+> _"Follow Christ. Belong in Christ. Grow in Christ. Lead for Christ. Multiply for Christ."_
+

@@ -1,0 +1,55 @@
+# Growing in Christ (GIC) Study Registry
+
+# Phase 5: Multiply for Christ
+
+## Formation of Others
+
+### Unit 1: Multiplying Disciples
+
+| Study ID | Study Title | Passage |
+|-----------|-----------|-----------|
+| GIC-P5-U1-S01 | Mature Men Who Mentor | Titus 2:1-2 |
+| GIC-P5-U1-S02 | Mature Women Who Disciple | Titus 2:3-5 |
+| GIC-P5-U1-S03 | Developing Young Leaders | Titus 2:6-8 |
+| GIC-P5-U1-S04 | Spiritual Stages of Growth | 1 John 2:12-14 |
+| GIC-P5-U1-S05 | Equipping the Saints | Ephesians 4:11-13 |
+
+### Unit 2: Developing Leaders
+
+| Study ID | Study Title | Passage |
+|-----------|-----------|-----------|
+| GIC-P5-U2-S01 | Leadership Character | Titus 1:5-9 |
+| GIC-P5-U2-S02 | Protecting Truth | Titus 1:10-16 |
+| GIC-P5-U2-S03 | Building Maturity | Ephesians 4:14-16 |
+| GIC-P5-U2-S04 | Gifts for Ministry | Ephesians 4:7-12 |
+| GIC-P5-U2-S05 | Multiplying Influence | Matthew 5:13-16 |
+
+### Unit 3: Building Healthy Teams
+
+| Study ID | Study Title | Passage |
+|-----------|-----------|-----------|
+| GIC-P5-U3-S01 | Unity in the Body | Ephesians 4:1-6 |
+| GIC-P5-U3-S02 | Building Healthy Relationships | Ephesians 4:25-32 |
+| GIC-P5-U3-S03 | Mutual Submission in Community | Ephesians 5:21 |
+| GIC-P5-U3-S04 | Humility in Community | Titus 3:1-2 |
+| GIC-P5-U3-S05 | Communities of Love | 1 John 4:7-12 |
+
+### Unit 4: Strengthening Communities
+
+| Study ID | Study Title | Passage |
+|-----------|-----------|-----------|
+| GIC-P5-U4-S01 | God's Household | Ephesians 2:19-22 |
+| GIC-P5-U4-S02 | Rooted in Love | Ephesians 3:14-19 |
+| GIC-P5-U4-S03 | Gospel-Shaped Communities | Titus 2:11-14 |
+| GIC-P5-U4-S04 | Devoted to Good Works | Titus 3:8 |
+| GIC-P5-U4-S05 | Love in Action | 1 John 3:16-18 |
+
+### Unit 5: Living on Mission
+
+| Study ID | Study Title | Passage |
+|-----------|-----------|-----------|
+| GIC-P5-U5-S01 | Salt of the Earth | Matthew 5:13 |
+| GIC-P5-U5-S02 | Light of the World | Matthew 5:14-16 |
+| GIC-P5-U5-S03 | Prayer and Mission | Ephesians 6:18-20 |
+| GIC-P5-U5-S04 | Witness Through Good Works | Titus 3:1-7 |
+| GIC-P5-U5-S05 | Building for the Future | Matthew 7:24-29 |
