@@ -1,11 +1,4 @@
----
-title: "Growing in Christ: Bible Study and Discipleship Pathways"
-seriesIndex: "[[LIC-Resources/content/GIC_Growing-in-Christ_Ecosystem/Index]]"
-prevStudy:"[[LIC-Resources/content/GIC_Growing-in-Christ_Ecosystem/Index]]"
-nextStudy: "[[DLDP_Phase2_Units_Studies]]"
-status: Planned
-updated: 2026-12-07
----
+
 ![[GIC_DLDP01_EN_PNG 1.png]]
 
 # Phase 1: Follow Christ (Developing Vision)

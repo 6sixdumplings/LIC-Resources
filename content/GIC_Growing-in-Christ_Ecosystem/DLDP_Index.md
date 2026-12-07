@@ -1,12 +1,11 @@
 ---
-title: "Growing in Christ: Bible Study and Discipleship Pathways"
+title: "Growing in Christ - Bible Study and Discipleship Pathways"
 seriesIndex: "[[LIC-Resources/content/GIC_Growing-in-Christ_Ecosystem/Index]]"
 prevStudy:
 nextStudy: "[[DLDP_Phase1_Units_Studies]]"
 status: Planned
 updated: 2026-12-07
 ---
-
 Welcome to **Growing in Christ (GIC)**, a learning ecosystem designed to help believers know God's Word, grow as a Christian disciple and leader.  
 
 Through Bible studies, discipleship resources and teaching context GIC seeks to serve individuals, small groups, churches, and ministry leaders at different stages of spiritual growth.

@@ -1,14 +1,8 @@
 ---
 title: "Growing in Christ (GIC) Curriculum & Resource Master Index"
 description: "Master navigation tree connecting Phases 1–5, Modules, Units, Studies, and Resource Tracks"
-tags:
-  - gic/index
-  - curriculum/master
-  - obsidian/navigation
-  - quartz/index
 updated: 2026-11-29
 ---
-
 # 🏛️ Growing in Christ (GIC) Master Navigation Index
 
 Welcome to the central navigation index for the **Growing in Christ (GIC)** Discipleship and Leader Development Pathway.
