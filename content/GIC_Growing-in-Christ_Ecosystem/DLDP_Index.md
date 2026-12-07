@@ -6,39 +6,17 @@ nextStudy: "[[DLDP_Phase1_Units_Studies]]"
 status: Planned
 updated: 2026-12-07
 ---
-Welcome to **Growing in Christ (GIC)**, a learning ecosystem designed to help believers know God's Word, grow as a Christian disciple and leader.  
 
-Through Bible studies, discipleship resources and teaching context GIC seeks to serve individuals, small groups, churches, and ministry leaders at different stages of spiritual growth.
-<br>
-The vision of GIC is rooted in Jesus' command to make disciples of all nations (Matt. 28:18-20) and the New Testament's vision of growing toward maturity in Christ (Eph. 4:11-16; Col. 1:28-29).
+![[DLDP_Index 1.png]]
 
----
+# The Discipleship Pathway
 
-## The Discipleship & Leader Development Pathway (DLDP)
-
-The DLDP organizes learning around **Phases**, **Modules**, and **Resources**.
+The discipleship and leader development pathway organizes learning around **Phases**, **Modules**, and **Resources**.
 
 - **Phases** describe key movements in the discipleship journey.
 - **Modules** are usually based on a book of the Bible or a major biblical theme.
 - **Resources** include Adult Bible Studies (ABS), Youth Bible Studies (YBS), Personal Discipleship Studies (PDS), Academic Exegesis and Commentary Resources (AECR), devotionals, and leadership materials.
 
-### Structure at a Glance
-
- Pathway
-
-    ↓
-
-Phase
-
-    ↓
-
-Module
-
-    ↓
-
-Resource
-
----
 
 ## The Five Phases of the DLDP
 
@@ -49,7 +27,8 @@ Resource
 |Phase 3| Grow in Christ|Formation of Character|How is Christ transforming my life?|
 |Phase 4| Lead for Christ|Formation of Influence|How can I serve and influence others for Christ?|
 |Phase 5| Multiply for Christ|Formation of Others|How can I help others follow and grow in Christ?|
-# Start the GIC Journey
+
+# Start the discipleship journey
 
 ## Phase 1: Follow Christ
 
@@ -72,14 +51,7 @@ Phase 2 explores **Ephesians** and focuses on the believer's identity, inheritan
 
 ### Formation of Character
 
-Develop Christian maturity through James and 1 John.
-
-- Enduring Faith
-- Living Wisdom
-- Authentic Faith
-- Kingdom Relationships
-- Love and Obedience
-- Discernment and Assurance
+Phase 3 focuses on developing Christian maturity through the practical wisdom of **James** and the relational discipleship of **1 John**. Through six units covering **Enduring Faith, Living Wisdom, Authentic Faith, Kingdom Relationships, Love and Obedience, and Discernment and Assurance**, participants learn to apply God's Word to everyday life and grow in Christlike character. The desired outcome is a mature disciple marked by wisdom, integrity, love, perseverance, obedience, and spiritual discernment.
 
 ➡ [[DLDP_Phase3_Units_Studies|**Enter Phase 3: Grow in Christ**]]
 
@@ -89,14 +61,7 @@ Develop Christian maturity through James and 1 John.
 
 ### Formation of Influence
 
-Learn to influence others through Christlike leadership.
-
-- Walking Worthy
-- Equipping Others
-- Leading the New Life
-- Leading Through Relationships
-- Standing Firm
-- Leadership Character
+Phase 4 develops servant leaders who influence others through Christlike character, faithful service, and spiritual maturity. Drawing primarily from **Ephesians 4-6** and **Titus 1-3**, participants explore six units covering **Equipping and Calling, Leading the New Life, Leading Through Relationships, Leading at Home and Work, Standing Firm in Spiritual Conflict, and Leadership Character and Influence**. The desired outcome is a servant leader who exercises Christlike influence in homes, workplaces, churches, ministries, teams, and communities.
 
 ➡ [[DLDP_Phase4_Units_Studies|**Enter Phase 4: Lead for Christ**]]
 
@@ -116,75 +81,4 @@ Invest in disciples, leaders, and healthy communities.
 
 ➡ [[Phase_5_Multiply_for_Christ_Formation_of_Others|**Enter Phase 5: Multiply for Christ**]]
 
----
-# Bible Study Library
-
-## Available Now
-
-### Matthew | Sermon on the Mount
-
-➡  [[SOM_Sermon-on-the-Moun_index_EN-CN|**24 Studies through Matthew 5-7**]]
-
-- Kingdom Character
-- Kingdom Influence
-- Kingdom Righteousness
-- Kingdom Relationships
-- Kingdom Practices
-- Kingdom Discernment
-- Kingdom Decision
-
----
-
-## Coming Soon
-
-### Ephesians
-
-**Identity • Community • Walk • Stand**
-
-➡  [[ABS_Ephesians_Index_EN-CN| 37 Studies through Ephesians]]
-
-
-### James
-
-**Faith and Wisdom in Everyday Life**
-
-➡ **Open James Library** 
-### 1 John
-
-**Assurance, Love, and Fellowship**
-
-➡ **Open 1 John Library**
-### Titus
-
-**Leadership, Character, and Good Works**
-
-➡ **Open Titus Library** 
-
----
-
-
-# Resource Types
-
-Each study may include one or more of the following resources:
-
-|Resource|Description|
-|---|---|
-|AECR|Academic Exegesis, Commentary & Reflection|
-|ABS|Adult Bible Study|
-|YBS|Youth Bible Study|
-|PDS|Personal Discipleship Study|
-|DEV|Devotional Resources|
-
----
-
-> _"Follow Christ. Belong in Christ. Grow in Christ. Lead for Christ. Multiply for Christ."_
-
-
----
-
-## 🚧 Under Construction
-The website is currently under construction, and we are in the process of editing and adding existing resources such as the **Sermon on the Mount (Matthew 5-7)** bible study series. Over the coming months we hope to add studies on James, Titus and 1 John.  
-
-Over the next 18 months, we will be working on a new youth and adults bible study notes and add new Ephesians resources, youth studies, discipleship materials, devotionals, and leadership resources will be added as they are completed.
-
-Thank you for your patience as this learning hub continues to grow.
+➡ [[Index|Return to Index Page]]

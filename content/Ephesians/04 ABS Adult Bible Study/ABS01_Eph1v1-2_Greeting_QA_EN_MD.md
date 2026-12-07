@@ -1,16 +1,12 @@
 ---
-title: "ABS01 | Ephesians 1:1-2 | Grace and Peace from God | 从神而来的恩典与平安"
-
-seriesIndex: "[[ABS_Ephesians_Index_EN-CN]]"
-
+title: ABS01 | Ephesians 1:1-2 | Grace and Peace from God | 从神而来的恩典与平安
+seriesIndex: "[[Index_Ephesians_ABS_EN-CN]]"
 prevStudy: "[[]]"
-
 nextStudy: "[[ABS02_Eph1v3-4_Election_Q_EN]]"
-
-status: "Planned"
+status: Planned
 ---
 
-Beginning | [[ABS_Ephesians_Index_EN-CN|↑ Index]] | [[ABS02_Eph1v3-4_Election_Q_EN|→ ABS02]] | 📄 PDF
+Beginning | [[Index_Ephesians_ABS_EN-CN|↑ Index]] | [[ABS02_Eph1v3-4_Election_Q_EN|→ ABS02]] | 📄 PDF
 
 # ABS01 | Ephesians 以弗所书 1:1-2 | Grace and Peace from God 从神而来的恩典与平安
 

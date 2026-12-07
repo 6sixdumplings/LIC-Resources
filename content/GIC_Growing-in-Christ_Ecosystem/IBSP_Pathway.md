@@ -133,7 +133,7 @@ Invest in disciples, leaders, and healthy communities.
 
 **Identity • Community • Walk • Stand**
 
-➡  [[ABS_Ephesians_Index_EN-CN| 37 Studies through Ephesians]]
+➡  [[Index_Ephesians_ABS_EN-CN| 37 Studies through Ephesians]]
 
 
 ### James
