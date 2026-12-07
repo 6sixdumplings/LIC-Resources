@@ -7,9 +7,7 @@ Identity → Community → Walk → Stand
 
 ---
 
-# UNIT 1: IDENTITY
-## Who Am I in Christ?
-## 我在基督里是谁？
+# UNIT 1: IDENTITY - Who Am I in Christ? 我在基督里是谁？
 
 [[ABS01_Eph1v1-2_Greeting_Q_EN_MD|ABS01 • Eph 1:1-2 • Grace and Peace from God • 从神而来的恩典与平安]]
 

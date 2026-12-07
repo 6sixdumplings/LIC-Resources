@@ -14,15 +14,15 @@
 
 ### Unit 1: Kingdom Identity
 
-| Study ID | Study Title | Passage |
-|-----------|-----------|-----------|
-| GIC-P1-U1-S01 | Entering the School of King Jesus | Matthew 5:1-2 |
-| GIC-P1-U1-S02 | Blessed Are the Poor in Spirit | Matthew 5:3 |
-| GIC-P1-U1-S03 | Blessed Are Those Who Mourn | Matthew 5:4 |
-| GIC-P1-U1-S04 | Blessed Are the Meek | Matthew 5:5 |
-| GIC-P1-U1-S05 | Hungering for Righteousness | Matthew 5:6 |
-| GIC-P1-U1-S06 | Marks of Kingdom Character | Matthew 5:7-10 |
-| GIC-P1-U1-S07 | Faithful Under Pressure | Matthew 5:11-12 |
+| Study ID      | Study Title                       | Passage         |
+| ------------- | --------------------------------- | --------------- |
+| GIC-P1-U1-S01 | Entering the School of King Jesus | [[Matthew 5:1-2 |
+| GIC-P1-U1-S02 | Blessed Are the Poor in Spirit    | Matthew 5:3     |
+| GIC-P1-U1-S03 | Blessed Are Those Who Mourn       | Matthew 5:4     |
+| GIC-P1-U1-S04 | Blessed Are the Meek              | Matthew 5:5     |
+| GIC-P1-U1-S05 | Hungering for Righteousness       | Matthew 5:6     |
+| GIC-P1-U1-S06 | Marks of Kingdom Character        | Matthew 5:7-10  |
+| GIC-P1-U1-S07 | Faithful Under Pressure           | Matthew 5:11-12 |
 
 ### Unit 2: Kingdom Influence
 
@@ -51,15 +51,15 @@
 
 ### Unit 5: Kingdom Practices
 
-| Study ID | Study Title | Passage |
-|-----------|-----------|-----------|
-| GIC-P1-U5-S01 | Giving Before the Father | Matthew 6:1-4 |
-| GIC-P1-U5-S02 | Authentic Prayer | Matthew 6:5-8 |
-| GIC-P1-U5-S03 | The Lord's Prayer | Matthew 6:9-13 |
-| GIC-P1-U5-S04 | The Practice of Forgiveness | Matthew 6:14-15 |
-| GIC-P1-U5-S05 | Fasting Before God | Matthew 6:16-18 |
-| GIC-P1-U5-S06 | Treasures in Heaven | Matthew 6:19-21 |
-| GIC-P1-U5-S07 | A Single Eye and Undivided Heart | Matthew 6:22-24 |
+| Study ID      | Study Title                       | Passage         |
+| ------------- | --------------------------------- | --------------- |
+| GIC-P1-U5-S01 | Giving Before the Father          | Matthew 6:1-4   |
+| GIC-P1-U5-S02 | Authentic Prayer                  | Matthew 6:5-8   |
+| GIC-P1-U5-S03 | The Lord's Prayer                 | Matthew 6:9-13  |
+| GIC-P1-U5-S04 | The Practice of Forgiveness       | Matthew 6:14-15 |
+| GIC-P1-U5-S05 | Fasting Before God                | Matthew 6:16-18 |
+| GIC-P1-U5-S06 | Treasures in Heaven               | Matthew 6:19-21 |
+| GIC-P1-U5-S07 | A Single Eye and Undivided Heart  | Matthew 6:22-24 |
 | GIC-P1-U5-S08 | Trusting God Rather Than Worrying | Matthew 6:25-34 |
 
 ### Unit 6: Kingdom Discernment

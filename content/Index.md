@@ -1,4 +1,4 @@
-{# Growing in Christ (GIC)
+# Growing in Christ (GIC)
 
 ## A Discipleship Pathway for Following Jesus
 
@@ -17,9 +17,6 @@ Over the next 18 months, new Ephesians resources, youth studies, discipleship ma
 Thank you for your patience as this learning hub continues to grow.
 
 ---
-
-
-
 # Start the GIC Journey
 
 ## Phase 1: Follow Christ
