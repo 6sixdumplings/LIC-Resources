@@ -6,6 +6,7 @@ nextStudy: "[[DLDP_Phase2_Units_Studies]]"
 status: Planned
 updated: 2026-12-07
 ---
+![[GIC_DLDP01_EN_PNG 1.png]]
 
 # Phase 1: Follow Christ (Developing Vision)
 

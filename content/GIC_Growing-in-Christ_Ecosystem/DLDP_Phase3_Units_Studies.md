@@ -1,4 +1,4 @@
-# Growing in Christ (GIC) Study Registry
+![[GIC_DLDP03_EN_PNG.png]]
 
 # Phase 3: Grow in Christ (Formation of Character)
 

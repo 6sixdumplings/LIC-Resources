@@ -6,10 +6,8 @@ nextStudy: "[[DLDP_Phase1_Units_Studies]]"
 status: Planned
 updated: 2026-12-07
 ---
-# Growing in Christ - Pathways
-## Bible Study and Discipleship Pathways 
----
-The Growing in Christ ecosystem currently consists of two complementary learning pathways.
+![[Index.png]]
+The Growing in Christ resource repository currently consists of two complementary learning pathways.
 
 |Pathway|Primary Focus|Key Question|
 |---|---|---|

@@ -1,3 +1,4 @@
+![[SOM 1.png]]
 # Sermon on the Mount: Master Adult Bible Study Questions Collection (ABS 01 – ABS 24)
 
 > **Compilation Note:** This master document aggregates all Adult Bible Study (ABS) question guides from Matthew 4:23 through Matthew 7:29 into a single, unified 24-study curriculum collection. All Scripture passages are formatted as clean Markdown blockquotes in both English (NIV) and Chinese (和合本). All discussion, reflection, and application questions are numbered sequentially without bullets.

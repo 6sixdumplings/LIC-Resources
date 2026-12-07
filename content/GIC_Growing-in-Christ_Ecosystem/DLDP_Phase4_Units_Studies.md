@@ -1,5 +1,4 @@
-# Growing in Christ (GIC) Study Registry
-
+![[GIC_DLDP04_EN_PNG.png]]
 # Phase 4: Lead for Christ (Formation of Influence)
 
 Phase 4 focuses on developing believers into servant leaders who influence others for Christ through character, relationships, service, and faithful stewardship. Leadership in God's kingdom begins not with position or authority, but with Christlike service. Drawing primarily from **Ephesians 4-6** and **Titus 1-3**, this phase helps participants answer the question, **"How can God use me to influence others for Christ?"** As believers learn to steward their gifts, strengthen churches, serve families, contribute to healthy teams, and advance God's mission, they begin to exercise influence that reflects the character and purposes of Christ.

@@ -1,5 +1,4 @@
-# GIC Resource Register
-
+![[GIC_DLDP02_EN_PNG.png]]
 
 # Phase 2: Belong in Christ (Formation of Identity)
 

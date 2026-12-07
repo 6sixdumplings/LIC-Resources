@@ -2,6 +2,7 @@
 title: "The Sermon on the Mount — Home Index"
 description: "A central jump site and narrative guide for the Matthew 5-7 sermon series in 2026."
 ---
+![[SOM.png]]
 
 ## 🗂️ The Sermon on the Mount (Matt 5-7) 
 # 《登山宝训》（马太福音5-7章）

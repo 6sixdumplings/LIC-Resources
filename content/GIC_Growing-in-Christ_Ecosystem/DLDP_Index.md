@@ -6,8 +6,8 @@ nextStudy: "[[DLDP_Phase1_Units_Studies]]"
 status: Planned
 updated: 2026-12-07
 ---
-# Growing in Christ - Discipleship and Leader Development Pathway  
-Welcome to **Growing in Christ (GIC)**, a learning ecosystem designed to help believers know God's Word, grow in Christlikeness, and participate in Christ's mission. 
+
+Welcome to **Growing in Christ (GIC)**, a learning ecosystem designed to help believers know God's Word, grow as a Christian disciple and leader.  
 
 Through Bible studies, discipleship resources and teaching context GIC seeks to serve individuals, small groups, churches, and ministry leaders at different stages of spiritual growth.
 <br>
@@ -82,7 +82,7 @@ Develop Christian maturity through James and 1 John.
 - Love and Obedience
 - Discernment and Assurance
 
-➡ [[Phase_3_Grow_in_Christ_Formation_of_Character|**Enter Phase 3: Grow in Christ**]]
+➡ [[DLDP_Phase3_Units_Studies|**Enter Phase 3: Grow in Christ**]]
 
 ---
 
@@ -99,7 +99,7 @@ Learn to influence others through Christlike leadership.
 - Standing Firm
 - Leadership Character
 
-➡ [[Phase_4_Lead_for_Christ_Formation_of_Influence|**Enter Phase 4: Lead for Christ**]]
+➡ [[DLDP_Phase4_Units_Studies|**Enter Phase 4: Lead for Christ**]]
 
 ---
 

@@ -6,6 +6,8 @@ nextStudy: "[[DLDP_Phase1_Units_Studies]]"
 status: Planned
 updated: 2026-12-07
 ---
+![[IBSP_Pathway.png]]
+
 # Growing in Christ: Inductive Bible Study Pathway
 
 ## A Learning Ecosystem for Discipleship, Leadership Development, and Bible Study

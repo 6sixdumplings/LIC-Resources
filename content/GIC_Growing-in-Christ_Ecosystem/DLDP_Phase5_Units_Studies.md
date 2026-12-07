@@ -1,5 +1,4 @@
-# Growing in Christ (GIC) Study Registry
-
+![[GIC_DLDP05_EN_PNG.png]]
 # Phase 5: Multiply for Christ
 
 ## Formation of Others
