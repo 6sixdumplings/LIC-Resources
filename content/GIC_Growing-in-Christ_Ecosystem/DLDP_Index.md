@@ -1,6 +1,6 @@
 ---
-title: "Growing in Christ - Bible Study and Discipleship Pathways"
-seriesIndex: "[[LIC-Resources/content/GIC_Growing-in-Christ_Ecosystem/Index]]"
+title: Growing in Christ - Bible Study and Discipleship Pathways
+seriesIndex: "[[LIC-Resources/content/index]]"
 prevStudy:
 nextStudy: "[[DLDP_Phase1_Units_Studies]]"
 status: Planned
@@ -81,4 +81,4 @@ Invest in disciples, leaders, and healthy communities.
 
 ➡ [[Phase_5_Multiply_for_Christ_Formation_of_Others|**Enter Phase 5: Multiply for Christ**]]
 
-➡ [[Index|Return to Index Page]]
+➡ [[LIC-Resources/content/index|Return to Index Page]]

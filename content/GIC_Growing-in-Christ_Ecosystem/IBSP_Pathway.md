@@ -1,6 +1,6 @@
 ---
-title: "Growing in Christ - Inductive Bible Study Pathway"
-seriesIndex: "[[LIC-Resources/content/GIC_Growing-in-Christ_Ecosystem/Index]]"
+title: Growing in Christ - Inductive Bible Study Pathway
+seriesIndex: "[[LIC-Resources/content/index]]"
 prevStudy:
 nextStudy: "[[DLDP_Phase1_Units_Studies]]"
 status: Planned

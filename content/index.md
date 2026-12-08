@@ -1,6 +1,6 @@
 ---
 title: "Growing in Christ: Bible Study and Discipleship Pathways"
-seriesIndex: "[[Index]]"
+seriesIndex: "[[LIC-Resources/content/index]]"
 prevStudy:
 nextStudy: "[[DLDP_Phase1_Units_Studies]]"
 status: Planned
