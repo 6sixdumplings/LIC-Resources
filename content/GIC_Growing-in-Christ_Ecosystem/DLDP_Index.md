@@ -1,10 +1,6 @@
 ---
-title: Growing in Christ - Bible Study and Discipleship Pathways
+title: Growing in Christ - Discipleship and Leader Development Pathway
 seriesIndex: "[[LIC-Resources/content/index]]"
-prevStudy:
-nextStudy: "[[DLDP_Phase1_Units_Studies]]"
-status: Planned
-updated: 2026-12-07
 ---
 
 ![[DLDP_Index.png]]

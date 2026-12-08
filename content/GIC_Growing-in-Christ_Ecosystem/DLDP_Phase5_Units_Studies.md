@@ -1,4 +1,7 @@
-
+---
+title: "Growing in Christ | Discipleship Pathway | Phase 5: Multiply for Christ"
+seriesIndex: "[[LIC-Resources/content/index]]"
+---
 ![[GIC_DLDP05_EN_PNG.png]]
 
 🏠 [[LIC-Resources/content/index|Home]] | ① [[DLDP_Phase1_Units_Studies|Follow]] | ② [[DLDP_Phase2_Units_Studies|Belong]] | ③ [[DLDP_Phase3_Units_Studies|Grow]] | ④ [[DLDP_Phase4_Units_Studies|Lead]] | ⑤ [[DLDP_Phase5_Units_Studies|Multiply]]

@@ -1,5 +1,5 @@
 ---
-title: "Growing in Christ - Ephesians Adult Bible Study"
+title: "Growing in Christ | Bible Study Pathway | Ephesians | Adult Bible Study (ABS)"
 seriesIndex: "[[Index_Ephesians_ABS_EN-CN]]"
 prevStudy:
 nextStudy: "[[ABS01_Eph1v1-2_Greeting_Q_EN_MD]]"

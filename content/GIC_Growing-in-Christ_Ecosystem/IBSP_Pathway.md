@@ -1,5 +1,5 @@
 ---
-title: Growing in Christ - Inductive Bible Study Pathway
+title: "Growing in Christ |Bible Study Pathway (ISBP)"
 seriesIndex: "[[LIC-Resources/content/index]]"
 prevStudy:
 nextStudy: "[[DLDP_Phase1_Units_Studies]]"

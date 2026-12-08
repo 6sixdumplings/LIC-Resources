@@ -1,3 +1,7 @@
+---
+title: "Growing in Christ | Bible Study Pathway | Sermon on the Mount | Adult Bible Study Series (ABS)"
+seriesIndex: "[[LIC-Resources/content/index]]"
+---
 ![[SOM.png]]
 # Sermon on the Mount
 

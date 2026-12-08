@@ -1,6 +1,6 @@
 ---
-title: "The Sermon on the Mount — Home Index"
-description: "A central jump site and narrative guide for the Matthew 5-7 sermon series in 2026."
+title: "Growing in Christ | Bible Study Pathway | Sermon on the Mount | Personally Delivered Sermons (PDS)"
+seriesIndex: "[[LIC-Resources/content/index]]"
 ---
 ![[SOM.png]]
 
