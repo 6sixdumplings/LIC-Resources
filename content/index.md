@@ -9,11 +9,11 @@ updated: 2026-12-07
 
 ![[Index.png]]
 
-🏠 [[index|GIC Home]] | 🧭 [[DLDP_Index|DLDP]] | 📖 [[IBSP_Pathway|IBSP]]
+🏠 [[index|GIC Home]] | 🧭 [[DLDP_Index|DLDP]] | 📖 [[GIC-IBSP Bible Study Pathway|IBSP]]
 
 🧭 [[DLDP_Index|DLDP]]: ① [[DLDP_Phase1_Units_Studies|Follow]] · ② [[DLDP_Phase2_Units_Studies|Belong]] · ③ [[DLDP_Phase3_Units_Studies|Grow]] · ④ [[DLDP_Phase4_Units_Studies|Lead]] · ⑤ [[DLDP_Phase5_Units_Studies|Multiply]]
 
-📖 [[IBSP_Pathway|IBSP]]: 🎙️ [[SOM_Sermon-on-the-Moun_index_EN-CN|SOM Sermons]] · 📘 [[Index_Sermon-on-the-Mount_ABS_EN-CN|Matthew ABS]] · 📗 [[Index_Ephesians_ABS_EN-CN|Ephesians ABS]]
+📖 [[GIC-IBSP Bible Study Pathway|IBSP]]: 🎙️ [[SOM_Sermon-on-the-Moun_index_EN-CN|SOM Sermons]] · 📘 [[Index_Sermon-on-the-Mount_ABS_EN-CN|Matthew ABS]] · 📗 [[Index_Ephesians_ABS_EN-CN|Ephesians ABS]]
 
 # GIC - Growing in Christ 
 
@@ -48,7 +48,7 @@ While each pathway has a distinct purpose, both pathways work together to form m
 
 #  Inductive Bible Study Pathway (IBSP) 
 
-➡ [[IBSP_Pathway|Inductive Bible Study Pathway (IBSP)]]
+➡ [[GIC-IBSP Bible Study Pathway|Inductive Bible Study Pathway (IBSP)]]
 
 The **Inductive Bible Study Pathway (IBSP)** focuses on understanding, interpreting, and applying Scripture through the study of books of the Bible and major biblical themes. Its primary goal is to help learners develop sound Bible study habits and a deeper understanding of God's Word.
 

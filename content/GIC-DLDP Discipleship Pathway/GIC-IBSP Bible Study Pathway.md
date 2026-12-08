@@ -8,9 +8,9 @@ updated: 2026-12-07
 ---
 ![[IBSP_Pathway.png]]
 
-🏠 [[index|GIC Home]] | 🧭 [[DLDP_Index|DLDP]] | 📖 **[[IBSP_Pathway|IBSP]]**
+🏠 [[index|GIC Home]] | 🧭 [[DLDP_Index|DLDP]] | 📖 **[[GIC-IBSP Bible Study Pathway|IBSP]]**
 
-📖 [[IBSP_Pathway|IBSP]]:
+📖 [[GIC-IBSP Bible Study Pathway|IBSP]]:
 
 🎙️ [[SOM_Sermon-on-the-Moun_index_EN-CN|SOM Sermons]]
 
