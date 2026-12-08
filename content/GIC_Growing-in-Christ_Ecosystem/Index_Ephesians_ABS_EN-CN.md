@@ -1,4 +1,9 @@
-# ABS_Ephesians_Index_EN-CN
+---
+title: "Growing in Christ - Ephesians Adult Bible Study"
+seriesIndex: "[[Index_Ephesians_ABS_EN-CN]]"
+prevStudy:
+nextStudy: "[[ABS01_Eph1v1-2_Greeting_Q_EN_MD]]"
+---
 ![[ABS_Ephesians_Index_EN-CN.png]]
 # Ephesians Adult Bible Study
 ## Living in the Riches of Christ

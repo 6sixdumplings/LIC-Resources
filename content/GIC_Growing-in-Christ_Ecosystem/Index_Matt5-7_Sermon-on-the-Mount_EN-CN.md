@@ -2,7 +2,7 @@
 title: "The Sermon on the Mount | 登山宝训"
 status: "Active"
 ---
-
+![[SOM.png]]
 # The Sermon on the Mount 登山宝训
 ## A Study Journey through Matthew 5–7 马太福音5–7章研习之旅
 

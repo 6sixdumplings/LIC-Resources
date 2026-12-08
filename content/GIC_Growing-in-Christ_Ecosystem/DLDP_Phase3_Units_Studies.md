@@ -1,5 +1,7 @@
 ![[GIC_DLDP03_EN_PNG.png]]
 
+🏠 [[DLDP_Index|Home]] | ① [[DLDP_Phase1_Units_Studies|Follow]] | ② [[DLDP_Phase2_Units_Studies|Belong]] | ③ [[DLDP_Phase3_Units_Studies|Grow]] | ④ [[DLDP_Phase4_Units_Studies|Lead]] | ⑤ [[DLDP_Phase5_Units_Studies|Multiply]]
+
 # Phase 3: Grow in Christ (Formation of Character)
 
 Phase 3 focuses on the transformation of the believer's character into the likeness of Christ. While biblical knowledge is important, Christian maturity is ultimately measured by a life that increasingly reflects the wisdom, character, and conduct of Jesus. Through studies in books such as **James** and **1 John**, participants are challenged to move beyond merely hearing God's Word to living it out in everyday life. The central question of this phase is, **"How do I become more like Christ?"**
@@ -104,3 +106,5 @@ This unit equips believers to recognize truth, resist deception, and live with a
 # Phase 3 Outcome
 
 By the end of Phase 3, participants should emerge as mature disciples whose lives increasingly reflect the character of Christ. They demonstrate **wisdom, integrity, love, humility, perseverance, obedience, discernment, and authentic faith**, enabling them to serve God faithfully and navigate life with spiritual maturity and gospel-centered conviction.
+
+🏠 [[DLDP_Index|Home]] | ① [[DLDP_Phase1_Units_Studies|Follow]] | ② [[DLDP_Phase2_Units_Studies|Belong]] | ③ [[DLDP_Phase3_Units_Studies|Grow]] | ④ [[DLDP_Phase4_Units_Studies|Lead]] | ⑤ [[DLDP_Phase5_Units_Studies|Multiply]]

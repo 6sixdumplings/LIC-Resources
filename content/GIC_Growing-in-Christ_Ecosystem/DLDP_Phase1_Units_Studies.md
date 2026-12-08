@@ -1,6 +1,8 @@
 
 ![[GIC_DLDP01_EN_PNG 1.png]]
 
+🏠 [[DLDP_Index|Home]] | ① [[DLDP_Phase1_Units_Studies|Follow]] | ② [[DLDP_Phase2_Units_Studies|Belong]] | ③ [[DLDP_Phase3_Units_Studies|Grow]] | ④ [[DLDP_Phase4_Units_Studies|Lead]] | ⑤ [[DLDP_Phase5_Units_Studies|Multiply]]
+
 # Phase 1: Follow Christ (Developing Vision)
 
 ### Core Question
@@ -91,12 +93,4 @@ By the end of Phase 1 participants should:
 
 # Go to the Next Phase
 
-
-
-## Detail Studies Registry
-
-➡  [[DLDP_Phase1_Units_Studies|GIC Phase 1: Follow Christ - vision]]
-➡  [[DLDP_Phase2_Units_Studies|GIC Phase 2: Belong in Christ - identity]]
-➡  [[DLDP_Phase3_Units_Studies|GIC Phase 3: Grow in Christ - character]]
-➡  [[DLDP_Phase4_Units_Studies|GIC Phase 4: Lead for Christ - influence]]
-➡  [[DLDP_Phase4_Units_Studies|GIC Phase 5: Multiply for Christ - forming others]]
+🏠 [[DLDP_Index|Home]] | ① [[DLDP_Phase1_Units_Studies|Follow]] | ② [[DLDP_Phase2_Units_Studies|Belong]] | ③ [[DLDP_Phase3_Units_Studies|Grow]] | ④ [[DLDP_Phase4_Units_Studies|Lead]] | ⑤ [[DLDP_Phase5_Units_Studies|Multiply]]

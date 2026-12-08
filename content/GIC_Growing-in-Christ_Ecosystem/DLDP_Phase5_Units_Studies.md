@@ -1,4 +1,8 @@
+
 ![[GIC_DLDP05_EN_PNG.png]]
+
+🏠 [[LIC-Resources/content/index|Home]] | ① [[DLDP_Phase1_Units_Studies|Follow]] | ② [[DLDP_Phase2_Units_Studies|Belong]] | ③ [[DLDP_Phase3_Units_Studies|Grow]] | ④ [[DLDP_Phase4_Units_Studies|Lead]] | ⑤ [[DLDP_Phase5_Units_Studies|Multiply]]
+
 # Phase 5: Multiply for Christ
 
 ## Formation of Others
@@ -52,3 +56,5 @@
 | DLD-P5-U5-S03 | Prayer and Mission | Ephesians 6:18-20 |
 | DLD-P5-U5-S04 | Witness Through Good Works | Titus 3:1-7 |
 | DLD-P5-U5-S05 | Building for the Future | Matthew 7:24-29 |
+
+🏠 [[DLDP_Index|Home]] | ① [[DLDP_Phase1_Units_Studies|Follow]] | ② [[DLDP_Phase2_Units_Studies|Belong]] | ③ [[DLDP_Phase3_Units_Studies|Grow]] | ④ [[DLDP_Phase4_Units_Studies|Lead]] | ⑤ [[DLDP_Phase5_Units_Studies|Multiply]]

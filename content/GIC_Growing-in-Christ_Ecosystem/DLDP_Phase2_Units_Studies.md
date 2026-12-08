@@ -1,5 +1,7 @@
 ![[GIC_DLDP02_EN_PNG.png]]
 
+🏠 [[DLDP_Index|Home]] | ① [[DLDP_Phase1_Units_Studies|Follow]] | ② [[DLDP_Phase2_Units_Studies|Belong]] | ③ [[DLDP_Phase3_Units_Studies|Grow]] | ④ [[DLDP_Phase4_Units_Studies|Lead]] | ⑤ [[DLDP_Phase5_Units_Studies|Multiply]]
+
 # Phase 2: Belong in Christ (Formation of Identity)
 
 Having embraced the Kingdom of Christ, believers are called to become firmly established in their new identity, inheritance, family, calling, and purpose in Him. Phase 2 explores these themes primarily through the book of **Ephesians**, helping disciples answer the foundational question: **"Who am I in Christ, and where do I belong?"** As participants discover the riches of God's grace, their union with Christ, their adoption into God's family, and their place within Christ's body, they gain a deeper understanding of what God has done for them and who He has called them to be.
@@ -127,3 +129,5 @@ How deeply does Christ love me?
 | DLD-P2-U6-S01 | Strengthened with Power | Ephesians 3:14-17 |
 | DLD-P2-U6-S02 | Knowing the Love of Christ | Ephesians 3:17-19 |
 | DLD-P2-U6-S03 | More Than We Can Imagine | Ephesians 3:20-21 |
+
+🏠 [[DLDP_Index|Home]] | ① [[DLDP_Phase1_Units_Studies|Follow]] | ② [[DLDP_Phase2_Units_Studies|Belong]] | ③ [[DLDP_Phase3_Units_Studies|Grow]] | ④ [[DLDP_Phase4_Units_Studies|Lead]] | ⑤ [[DLDP_Phase5_Units_Studies|Multiply]]
